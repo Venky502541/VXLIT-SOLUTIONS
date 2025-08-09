@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Internship Programs - VXLIT SOLUTIONS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:600,700&display=swap"/>
+<style>
+  body { font-family: 'Poppins', sans-serif; background:#fafbfc; }
+  .navbar { box-shadow:0 2px 12px rgba(30,30,30,0.07); background:white; }
+  .navbar-brand img { height:40px; margin-right:12px; }
+  .navbar .navbar-brand { color: #ff6600 !important; }
+  .nav-link { color: #232323 !important; font-weight:500; }
+  .nav-link.active { color: #ff6600 !important; }
+  .page-banner {
+    background: url('img/internship.jpg') center/cover no-repeat;
+    height: 300px; display:flex; align-items:center; justify-content:center;
+    color:white; text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+    font-weight: 700; font-size: 2.8rem; margin-bottom: 40px;
+  }
+  .internship-card {
+    border-radius: 16px; background: white; padding: 30px;
+    box-shadow: 0 2px 12px rgba(255,102,0,0.14);
+    transition: transform 0.3s ease; height: 100%;
+  }
+  .internship-card:hover { transform: translateY(-8px); }
+  .internship-title { color: #ff6600; font-weight: 700; margin-bottom: 1rem; font-size: 1.75rem; }
+  .button-apply {
+    background: #ff6600;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 28px;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s;
+    cursor: pointer;
+  }
+  .button-apply:hover {
+    background: #fcc200;
+    color: #232323;
+  }
+  .form-section {
+    background: #fff0db;
+    padding: 50px 20px;
+    border-radius: 16px;
+    margin-top: 50px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  label { font-weight: 600; color: #464646; }
+  
+  @media (max-width:768px) {
+    .page-banner { height: 200px; font-size: 1.8rem; padding: 0 10px; }
+    .internship-card { margin-bottom: 30px; }
+    .internship-title { font-size: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">
+      <img src="img/logo.png" alt="VXLIT SOLUTIONS" /> VXLIT SOLUTIONS
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse text-uppercase" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link active" href="internships.html">Internships</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="placement.html">Placement</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Banner -->
+<section class="page-banner">Internship Programs</section>
+
+<!-- Internship Cards -->
+<div class="container mb-5">
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="internship-card">
+        <h2 class="internship-title">Short-Term Internship</h2>
+        <p><strong>Duration:</strong> 4 – 6 Weeks</p>
+        <p>Gain essential skills quickly with our focused short-term internships. Designed for efficiency, this program balances intensive learning with hands-on application.</p>
+        <ul>
+          <li>Focused training in selected technologies</li>
+          <li>One mini-project with certification</li>
+          <li>Flexible scheduling options</li>
+          <li>Soft skills & interview prep sessions</li>
+          <li>Eligibility: Students & fresh graduates</li>
+        </ul>
+        <button class="button-apply" onclick="document.getElementById('applyForm').scrollIntoView({behavior:'smooth'});">Apply Now</button>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="internship-card">
+        <h2 class="internship-title">Long-Term Internship</h2>
+        <p><strong>Duration:</strong> 3 – 6 Months</p>
+        <p>Get comprehensive industry exposure with our extensive long-term internship. Develop advanced skills, work on multiple projects, and receive dedicated placement support.</p>
+        <ul>
+          <li>Multiple real-world projects</li>
+          <li>Advanced tools & industry mentoring</li>
+          <li>Placement assistance & mock interviews</li>
+          <li>Certificate & LOR provided</li>
+          <li>Eligibility: Students & fresh graduates</li>
+        </ul>
+        <button class="button-apply" onclick="document.getElementById('applyForm').scrollIntoView({behavior:'smooth'});">Apply Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Application Form -->
+<section class="form-section" id="applyForm">
+  <h3 class="text-center mb-4" style="color:#ff6600;">Internship Application Form</h3>
+  <form action="form_handler.php" method="POST">
+    <div class="mb-3">
+      <label>Full Name *</label>
+      <input type="text" name="name" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label>Email Address *</label>
+      <input type="email" name="email" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label>Phone Number *</label>
+      <input type="tel" name="phone" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label>Educational Qualification *</label>
+      <select name="education" class="form-select" required>
+        <option value="" disabled selected>Select your qualification</option>
+        <option>B.Tech</option>
+        <option>M.Tech</option>
+        <option>MCA</option>
+        <option>MBA</option>
+        <option>M.Sc</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label>Internship Course Interested In *</label>
+      <select id="internship_course" name="internship_course" class="form-select" required>
+        <option value="" disabled selected>Select course</option>
+        <option>C & Data Structures</option>
+        <option>C++ Programming</option>
+        <option>Java</option>
+        <option>Android Development</option>
+        <option>IoT</option>
+        <option>Python</option>
+        <option>Oracle</option>
+        <option>Testing Tools</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+    <div class="mb-3" id="otherCourseField" style="display:none;">
+      <label>Please specify your course *</label>
+      <input type="text" name="other_course" id="other_course" class="form-control">
+    </div>
+    <div class="mb-3">
+      <label>Internship Type *</label>
+      <select name="internship_type" class="form-select" required>
+        <option value="" disabled selected>Select internship type</option>
+        <option>Short-Term</option>
+        <option>Long-Term</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label>Additional Message or Notes</label>
+      <textarea name="message" class="form-control" rows="4"></textarea>
+    </div>
+    <div class="text-center">
+      <button type="submit" class="button-apply">Submit Application</button>
+    </div>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="footer-bg py-4 mt-5 text-center">
+  <div class="container">
+    <p class="mb-1 fs-5"><strong>VXLIT SOLUTIONS</strong></p>
+    <p class="small">Beside BigC Road, P&T, MG Road, Vijayawada, 520010 | 
+      <a href="tel:+919963674858">9963674858</a> | 
+      <a href="mailto:vxlinfo@gmail.com">vxlinfo@gmail.com</a>
+    </p>
+    <p class="small mb-0">&copy; 2025 VXLIT SOLUTIONS. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.getElementById('internship_course').addEventListener('change', function() {
+  var otherField = document.getElementById('otherCourseField');
+  if (this.value === 'Other') {
+    otherField.style.display = 'block';
+    document.getElementById('other_course').required = true;
+  } else {
+    otherField.style.display = 'none';
+    document.getElementById('other_course').required = false;
+  }
+});
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({duration:900});</script>
+</body>
+</html>

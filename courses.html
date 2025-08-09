@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Empower Your IT Career with Trending Courses - VXLIT SOLUTIONS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"/>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:600,700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; background: #fafbfc; color: #333; }
+    .navbar { box-shadow: 0 2px 12px rgba(30,30,30,0.07); background: white; }
+    .navbar-brand img { height: 40px; margin-right: 12px; }
+    .navbar .navbar-brand { color: #ff6600 !important; font-weight: 700; }
+    .nav-link { color: #232323 !important; font-weight: 500; }
+    .nav-link.active { color: #ff6600 !important; }
+    .page-banner {
+      background: linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.38)), url('img/courses-banner.jpg') center/cover no-repeat;
+      height: 270px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 2.4rem;
+      text-align:center;
+      text-shadow: 1px 2px 12px rgba(0,0,0,0.5);
+      margin-bottom: 40px;
+    }
+    .section-title {
+      font-weight: 700;
+      text-align: center;
+      color: #232323;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+    .section-title:after {
+      content: '';
+      display: block;
+      height: 3px;
+      width: 60px;
+      background: #ff6600;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+    .section-intro {
+      max-width: 720px;
+      margin: 0 auto 40px auto;
+      font-size: 1.15rem;
+      color: #444;
+      line-height: 1.65;
+      text-align: center;
+    }
+    .card-course {
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 2px 14px rgba(255,102,0,0.07);
+      transition: transform 0.3s ease;
+      height: 100%;
+      background: white;
+    }
+    .card-course:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 40px rgba(255,102,0,0.12);
+    }
+    .card-body {
+      padding: 20px;
+      text-align: center;
+    }
+    .card-title {
+      color: #ff6600;
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+    .card-text {
+      color: #555;
+      font-size: 1rem;
+      margin-bottom: 18px;
+      min-height: 60px;
+    }
+    .btn-main {
+      background: #ff6600;
+      color: white;
+      font-weight: 700;
+      border-radius: 24px;
+      padding: 10px 28px;
+      font-size: 1rem;
+      box-shadow: 0 4px 24px rgba(255,102,0,0.13);
+      transition: background 0.25s ease;
+      border: none;
+    }
+    .btn-main:hover {
+      background: #fcc200;
+      color: #232323;
+    }
+    .modal-header {
+      background: #ff6600;
+      color: white;
+    }
+    .modal-title { font-weight: 600; }
+    .footer-bg {
+      background: #faf0e4;
+      color: #232323;
+      margin-top: 60px;
+    }
+    .footer-bg a { color: #ff6600; text-decoration: none; }
+    @media (max-width: 992px) {
+      .card-title { font-size: 1.05rem; }
+    }
+    @media (max-width: 768px) {
+      .page-banner {
+        font-size: 1.2rem;
+        height: 120px;
+      }
+      .card-body { padding: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="img/logo.png" alt="VXLIT SOLUTIONS" /> VXLIT SOLUTIONS
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse text-uppercase" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="internships.html">Internships</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="placement.html">Placement</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Banner -->
+<section class="page-banner" data-aos="fade-down">
+  Our Trending IT Courses
+</section>
+
+<!-- Introduction -->
+<section class="section-intro" data-aos="fade-up">
+  <p>At VXLIT SOLUTIONS, we empower you to take the next step in your IT career through industry-relevant courses taught by experienced professionals. Gain hands-on experience with live projects, master the latest technologies, and unlock premium placement opportunities that launch your success.</p>
+  <p>Choose from a comprehensive portfolio of trending courses designed to match market demand, from programming and development to data science, cloud computing, cybersecurity, and more.</p>
+</section>
+
+<!-- Courses Grid -->
+<section class="container pb-5">
+  <h2 class="section-title" data-aos="fade-up">Explore & Enroll</h2>
+  <div class="row g-4" data-aos="fade-up">
+    <!-- Course Cards -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">C & Data Structures</h5>
+          <p class="card-text">Master C language fundamentals, pointers, arrays, linked lists, trees, and algorithm design.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="C & Data Structures">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Java Programming</h5>
+          <p class="card-text">Learn OOP concepts, multithreading, servlets, JSP, frameworks like Spring, and real-world projects.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Java Programming">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Python Development</h5>
+          <p class="card-text">Experience Python scripting, web development, data analysis, machine learning, and automation.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Python Development">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Android Development</h5>
+          <p class="card-text">Build native applications with Java/Kotlin, UI design, lifecycle management, and API integration.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Android Development">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Data Science & ML</h5>
+          <p class="card-text">Hands-on training in data manipulation, visualization, machine learning algorithms, and AI basics.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Data Science & Machine Learning">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Web Development (Full Stack)</h5>
+          <p class="card-text">Master HTML, CSS, JavaScript, React.js, Node.js, Express, and database integration.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Web Development (Full Stack)">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Cyber Security</h5>
+          <p class="card-text">Learn ethical hacking, network security, vulnerability assessment, and countermeasures.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Cyber Security">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Cloud Computing & DevOps</h5>
+          <p class="card-text">Explore AWS basics, cloud infrastructure, Docker, CI/CD pipelines, and automation.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Cloud Computing & DevOps">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">UI/UX Design</h5>
+          <p class="card-text">Learn wireframing, prototyping, user-centric design with tools like Figma and Adobe XD.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="UI/UX Design">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Blockchain Technology</h5>
+          <p class="card-text">Get introduced to decentralized ledgers, smart contracts, and blockchain applications.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Blockchain Technology">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Oracle Database</h5>
+          <p class="card-text">Master queries, PL/SQL, procedures, triggers, and database administration basics.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Oracle Database">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- AI Course -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Artificial Intelligence</h5>
+          <p class="card-text">Learn AI fundamentals, neural networks, deep learning, natural language processing, and AI project deployment.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Artificial Intelligence">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Generative AI Course -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card card-course h-100">
+        <div class="card-body">
+          <h5 class="card-title">Generative AI</h5>
+          <p class="card-text">Master ChatGPT, Midjourney, diffusion models, large language models (LLMs), and building your own Gen AI applications.</p>
+          <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Generative AI">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+<!-- Flutter Development Course -->
+<div class="col-sm-6 col-md-4 col-lg-3">
+  <div class="card card-course h-100">
+    <div class="card-body">
+      <h5 class="card-title">Flutter Development</h5>
+      <p class="card-text">Build beautiful, high-performance cross-platform apps for Android and iOS using Flutter and Dart.</p>
+      <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Flutter Development">Enroll Now</button>
+    </div>
+  </div>
+</div>
+
+<!-- Power BI & Tableau Course -->
+<div class="col-sm-6 col-md-4 col-lg-3">
+  <div class="card card-course h-100">
+    <div class="card-body">
+      <h5 class="card-title">Power BI & Tableau</h5>
+      <p class="card-text">Master data visualization, business reporting, and analytics dashboards using Power BI and Tableau.</p>
+      <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Power BI & Tableau">Enroll Now</button>
+    </div>
+  </div>
+</div>
+
+<!-- Digital Marketing Course -->
+<div class="col-sm-6 col-md-4 col-lg-3">
+  <div class="card card-course h-100">
+    <div class="card-body">
+      <h5 class="card-title">Digital Marketing</h5>
+      <p class="card-text">Learn SEO, SEM, social media marketing, Google Ads, email marketing & analytics strategies to grow businesses online.</p>
+      <button class="btn btn-main enroll-btn" data-bs-toggle="modal" data-bs-target="#enrollModal" data-course="Digital Marketing">Enroll Now</button>
+    </div>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<!-- ENROLLMENT FORM MODAL -->
+<div class="modal fade" id="enrollModal" tabindex="-1" aria-labelledby="enrollModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <form class="modal-content" action="form_handler.php" method="POST">
+        <input type="hidden" name="form_type" value="Course Enrollment">
+      <div class="modal-header">
+        <h5 class="modal-title" id="enrollModalLabel">Enroll for Course</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+          <label class="form-label">Course Name</label>
+          <input type="text" class="form-control" id="modalCourseName" name="course" readonly>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" name="email" placeholder="Your email" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" name="phone" placeholder="Your contact number" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Educational Qualification</label>
+          <select name="qualification" class="form-select" required>
+            <option value="" disabled selected>Select your qualification</option>
+            <option>B.Tech</option>
+            <option>M.Tech</option>
+            <option>MCA</option>
+            <option>MBA</option>
+            <option>M.Sc</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Additional Message (Optional)</label>
+          <textarea name="message" class="form-control" rows="3" placeholder="Additional details or questions..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="submit" class="btn btn-main w-100">Submit Enrollment</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer-bg py-4 mt-5 text-center">
+  <div class="container">
+    <p class="mb-1 fs-5"><strong>VXLIT SOLUTIONS</strong></p>
+    <p class="small">
+      Beside BigC Road, P&T, MG Road, Vijayawada, 520010 | 
+      <a href="tel:+919963674858">9963674858</a> | 
+      <a href="mailto:vxlinfo@gmail.com">vxlinfo@gmail.com</a>
+    </p>
+    <p class="small mb-0">&copy; 2025 VXLIT SOLUTIONS. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 900 });
+  // Auto-fill course name in modal
+  document.querySelectorAll('.enroll-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      var course = this.getAttribute('data-course');
+      document.getElementById('modalCourseName').value = course;
+    });
+  });
+</script>
+</body>
+</html>

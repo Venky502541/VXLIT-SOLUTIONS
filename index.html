@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>VXLIT SOLUTIONS – IT Training, Internships, Projects, Placement</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:600,700&display=swap"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <style>
+    body { font-family: 'Poppins', sans-serif; background:#fafbfc;}
+    .navbar{ box-shadow:0 2px 12px rgba(30,30,30,0.07); background:white;}
+    .navbar-brand img{ height:40px; margin-right:12px;}
+    .navbar .navbar-brand { color: #ff6600 !important; }
+    .nav-link { color: #232323 !important; font-weight:500; }
+    .nav-link.active { color: #ff6600 !important;}
+    .hero-section {
+      padding: 80px 0 60px 0;
+      background: linear-gradient(90deg,#fff 80%, #fff0db 100%);
+    }
+    .hero-content h1 { font-size: 3rem; font-weight: 700; color:#232323;}
+    .hero-content .lead { color:#555; font-size:1.3rem;}
+    .animated-text { color:#ff6600; font-weight:700; font-size:1.5rem; }
+    .btn-main {
+      background:#ff6600; color:white; font-weight:700; border-radius:28px; padding:12px 36px;
+      font-size:1.15rem; box-shadow:0 4px 24px rgba(255,102,0,0.10);
+      border:none; transition:.25s;
+    }
+    .btn-main:hover { background:#fcc200; color:#232323; }
+    .btn-outline-main { border:2px solid #ff6600!important; color:#ff6600!important; }
+    .btn-outline-main:hover {background:#ff6600!important;color:white!important;}
+    .stats-section {background:#fff0db;}
+    .stats-box {background:white; color:#ff6600; border-radius:12px; padding:30px 0;
+    box-shadow:0 2px 16px rgba(255,102,0,0.09);}
+    .stats-box h2 {font-size:2.3rem; font-weight:800;}
+    .section-title {font-weight:700; color:#232323;}
+    .card { border:none; border-radius:16px; box-shadow:0 2px 16px rgba(30,30,30,0.05);}
+    .card-title { color:#ff6600; font-weight:600; }
+    .card:hover { box-shadow:0 10px 40px rgba(255,102,0,0.07); }
+    .best-section {background:white;}
+    .best-feature { background:#fff0db; border-radius:14px; padding:22px 12px; box-shadow:0 2px 8px #fce2cf66;}
+    .best-feature i { font-size:2.2rem; color: #ff6600; }
+    .star-rating { color:#fcc200; font-size:2.2rem;}
+    .footer-bg { background:#faf0e4; color:#232323; }
+    .footer-bg a { color:#ff6600; text-decoration:none;}
+    .internships-section {
+      background: #fff9f0; padding: 60px 0;
+    }
+    .internship-card {
+      border-radius: 16px;
+      background: white;
+      padding: 30px;
+      box-shadow: 0 2px 12px rgba(255,102,0,0.15);
+      transition: transform 0.3s ease;
+      height: 100%;
+    }
+    .internship-card:hover {
+      transform: translateY(-8px);
+    }
+    .internship-title {
+      color: #ff6600;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+    .internship-btn {
+      background: #ff6600;
+      color: white;
+      border-radius: 28px;
+      padding: 10px 28px;
+      font-weight: 600;
+      border: none;
+      transition: background 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .internship-btn:hover {
+      background: #fcc200;
+      color: #232323;
+      text-decoration: none;
+    }
+    @media (max-width:768px) {
+      .hero-content h1{font-size:2.1rem;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="img/logo.png" alt="VXLIT SOLUTIONS">VXLIT SOLUTIONS
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse text-uppercase" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="internships.html">Internships</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="placement.html">Placement</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Dynamic Text -->
+  <section class="hero-section">
+    <div class="container hero-content text-center" data-aos="fade-up">
+      <h1 class="mb-3">Launch Your IT Career with VXLIT SOLUTIONS</h1>
+      <div class="animated-text mb-4" id="typed"></div>
+      <p class="lead mb-4">Training | Internships | Live Projects | Guaranteed Placement Support</p>
+      <a href="courses.html" class="btn btn-main btn-lg mx-2">Explore Courses</a>
+      <a href="contact.html" class="btn btn-outline-main btn-lg mx-2">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section py-4">
+    <div class="container">
+      <div class="row text-center" data-aos="fade-up">
+        <div class="col-6 col-lg-3 mb-3"><div class="stats-box"><h2>1000+</h2><p>Students Trained</p></div></div>
+        <div class="col-6 col-lg-3 mb-3"><div class="stats-box"><h2>95%</h2><p>Placement Rate</p></div></div>
+        <div class="col-6 col-lg-3 mb-3"><div class="stats-box"><h2>50+</h2><p>Courses & Technologies</p></div></div>
+        <div class="col-6 col-lg-3 mb-3"><div class="stats-box"><h2>10+</h2><p>Years of Excellence</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Grid -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-4" data-aos="fade-down">Our Leading Courses</h2>
+      <div class="row g-4" data-aos="fade-up">
+        <!-- Course Cards -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 text-center">
+            <img src="img/course1.jpg" class="card-img-top" alt="C & DS">
+            <div class="card-body">
+              <h5 class="card-title">C & Data Structures</h5>
+              <p class="card-text">Foundation for every coder with practice projects.</p>
+              <a href="contact.html" class="btn btn-main btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 text-center">
+            <img src="img/java.jpg" class="card-img-top" alt="Java">
+            <div class="card-body">
+              <h5 class="card-title">Java</h5>
+              <p class="card-text">Enterprise app development with industry frameworks.</p>
+              <a href="contact.html" class="btn btn-main btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 text-center">
+            <img src="img/python.jpg" class="card-img-top" alt="Python">
+            <div class="card-body">
+              <h5 class="card-title">Python</h5>
+              <p class="card-text">Automation, web, data science, and AI made simple.</p>
+              <a href="contact.html" class="btn btn-main btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 text-center">
+            <img src="img/iot.jpg" class="card-img-top" alt="IoT">
+            <div class="card-body">
+              <h5 class="card-title">IoT</h5>
+              <p class="card-text">Smart devices and embedded projects with hands-on.</p>
+              <a href="contact.html" class="btn btn-main btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 text-center">
+            <img src="img/android.jpg" class="card-img-top" alt="Android">
+            <div class="card-body">
+              <h5 class="card-title">Android Development</h5>
+              <p class="card-text">Build native Android apps from scratch.</p>
+              <a href="contact.html" class="btn btn-main btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 text-center">
+            <img src="img/testing.jpg" class="card-img-top" alt="Testing Tools">
+            <div class="card-body">
+              <h5 class="card-title">Testing Tools</h5>
+              <p class="card-text">Learn manual and automated testing fundamentals.</p>
+              <a href="contact.html" class="btn btn-main btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 text-center">
+            <img src="img/oracle.jpg" class="card-img-top" alt="Oracle">
+            <div class="card-body">
+              <h5 class="card-title">Oracle</h5>
+              <p class="card-text">Database design & PL/SQL programming training.</p>
+              <a href="contact.html" class="btn btn-main btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="courses.html" class="btn btn-main btn-lg">See All Courses</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internship Section -->
+  <section class="internships-section" data-aos="fade-up">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Internship Programs</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5">
+          <div class="internship-card">
+            <h4 class="internship-title">Short-Term Internship</h4>
+            <p>Duration: 4–6 Weeks</p>
+            <ul>
+              <li>Quick skill upgrade</li>
+              <li>Mini-project with documentation</li>
+              <li>Flexible schedule & batches</li>
+              <li>Certificate of completion</li>
+            </ul>
+            <a class="internship-btn" href="internships.html">Know More</a>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="internship-card">
+            <h4 class="internship-title">Long-Term Internship</h4>
+            <p>Duration: 3–6 Months</p>
+            <ul>
+              <li>In-depth industry projects</li>
+              <li>Multiple skill enhancements</li>
+              <li>Dedicated placement support</li>
+              <li>Certificate & Letter of Recommendation</li>
+            </ul>
+            <a class="internship-btn" href="internships.html">Know More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why VXLIT is Best -->
+  <section class="best-section py-5">
+    <div class="container text-center">
+      <h2 class="section-title mb-4" data-aos="fade-up">
+        Why Students Choose <span style="color:#ff6600;">VXLIT SOLUTIONS</span>
+      </h2>
+      <div class="mb-3 star-rating" data-aos="fade-up">
+        &#9733;&#9733;&#9733;&#9733;&#9733; <span class="fs-4 fw-bold ms-2" style="color:#232323;">4.9 / 5.0 Rating</span>
+      </div>
+      <div class="row justify-content-center mt-4" data-aos="fade-up">
+        <div class="col-sm-6 col-lg-3 mb-3">
+          <div class="best-feature d-flex align-items-center">
+            <i class="bi bi-people-fill me-3"></i>
+            <div><h6>Expert Trainers</h6><small>Industry Professionals</small></div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 mb-3">
+          <div class="best-feature d-flex align-items-center">
+            <i class="bi bi-check-circle-fill me-3"></i>
+            <div><h6>95% Placement</h6><small>Proven Success Rate</small></div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 mb-3">
+          <div class="best-feature d-flex align-items-center">
+            <i class="bi bi-laptop-fill me-3"></i>
+            <div><h6>Live Projects</h6><small>Real Market Experience</small></div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 mb-3">
+          <div class="best-feature d-flex align-items-center">
+            <i class="bi bi-journal-bookmark-fill me-3"></i>
+            <div><h6>Certified Internships</h6><small>Boost Your Resume</small></div>
+          </div>
+        </div>
+      </div>
+      <p class="mt-4 fst-italic" style="color:#666;" data-aos="fade-up">
+        "VXLIT SOLUTIONS is the top choice in Vijayawada for IT learning, mentorship, and placement success."
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-bg py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-1 fs-5"><strong>VXLIT SOLUTIONS</strong></p>
+      <p class="small">Beside BigC Road, P&T, MG Road, Vijayawada, 520010 |
+        <a href="tel:+919963674858">9963674858</a> |
+        <a href="mailto:vxlinfo@gmail.com">vxlinfo@gmail.com</a>
+      </p>
+      <p class="small mb-0">&copy; 2025 VXLIT SOLUTIONS. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script>
+    AOS.init({duration:900});
+    new Typed('#typed', {
+      strings: [
+        'Internships and project support',
+        'C programming, C++ & Data Structures Training',
+        'Java full stack & Android App Development',
+        'Python & Data Science Excellence',
+        'Artificial Intelligence & Machine learning and ',
+        'IoT, Testing Tools & Live Projects',
+        'Guaranteed Placement Assistance'
+        
+      ],
+      typeSpeed: 50,
+      backSpeed: 25,
+      backDelay: 1500,
+      loop: true
+    });
+  </script>
+</body>
+</html>
